@@ -10,19 +10,19 @@ The wiki can be translated into other languages using Google translate. Four lan
 * [Traduzione italiana / Italian translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=it)
 * [Traduction française / French translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=fr)
 # Other Manuals
-[Mode d'emploi - Quansheng UV K5 Firmware F4HWN V4.2 édition Bandscope](https://github.com/user-attachments/files/21702665/MODE.D.EMPLOI.-.Quansheng.UV.K5.Firmware.F4HWN.V4.2.pdf). Merci Mathieu 🙏🏻
-[Manuel](https://github.com/user-attachments/files/18348900/La.Radio.mais.version.3.9.pdf) en Français rédigé par Christian [F4WDC](https://www.qrz.com/db/F4WDC). Merci Christian 🙏🏻
-[Manuel](https://github.com/user-attachments/files/21815057/MENU.FIRMWARE.F4HWN.v4.2.pdf) en Français rédigé par Alain 14UVR010 du groupe FaceBook [UV-K5 France](https://www.facebook.com/groups/768226204923260). Merci Alain 🙏🏻
-[Manuale](https://github.com/user-attachments/files/23427200/Quansheng.UV-K5.-.Manuale.del.Firmware.F4HWN.v4.2.-.Copia.pdf) tradotto in Italiano. Grazie [Pietss](https://github.com/pietss) 🙏🏻
-[Manual](https://docs.google.com/document/d/e/2PACX-1vRWCdGw5Ycow5rdHmjd5qm-5Law3FKDucPhIGYgBlKgq535jCtJH1aoPR6sFHxmcUR3Tm-UR-oV_Skj/pub?urp=gmail_link) em Português do Brasil redigido por [TheSeaAngler](https://github.com/TheSeaAngler) 🇧🇷. Obrigado TheSeaAngler 🙏🏻
+* [Mode d'emploi - Quansheng UV K5 Firmware F4HWN V4.2 édition Bandscope](https://github.com/user-attachments/files/21702665/MODE.D.EMPLOI.-.Quansheng.UV.K5.Firmware.F4HWN.V4.2.pdf). Merci Mathieu 🙏🏻
+* [Manuel](https://github.com/user-attachments/files/18348900/La.Radio.mais.version.3.9.pdf) en Français rédigé par Christian [F4WDC](https://www.qrz.com/db/F4WDC). Merci Christian 🙏🏻
+* [Manuel](https://github.com/user-attachments/files/21815057/MENU.FIRMWARE.F4HWN.v4.2.pdf) en Français rédigé par Alain 14UVR010 du groupe FaceBook [UV-K5 France](https://www.facebook.com/groups/768226204923260). Merci Alain 🙏🏻
+* [Manuale](https://github.com/user-attachments/files/23427200/Quansheng.UV-K5.-.Manuale.del.Firmware.F4HWN.v4.2.-.Copia.pdf) tradotto in Italiano. Grazie [Pietss](https://github.com/pietss) 🙏🏻
+* [Manual](https://docs.google.com/document/d/e/2PACX-1vRWCdGw5Ycow5rdHmjd5qm-5Law3FKDucPhIGYgBlKgq535jCtJH1aoPR6sFHxmcUR3Tm-UR-oV_Skj/pub?urp=gmail_link) em Português do Brasil redigido por [TheSeaAngler](https://github.com/TheSeaAngler) 🇧🇷. Obrigado TheSeaAngler 🙏🏻
 # Chapters
-[About this firmware](https://github.com/armel/uv-k5-firmware-custom/wiki/About)
-[Radio operation](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation)
-[Menu](https://github.com/armel/uv-k5-firmware-custom/wiki/Menu)
-[Button functions](https://github.com/armel/uv-k5-firmware-custom/wiki/Button-functions)
-[Spectrum analyzer](https://github.com/armel/uv-k5-firmware-custom/wiki/Spectrum-analyzer)
-[FM broadcast radio receiver](https://github.com/armel/uv-k5-firmware-custom/wiki/FM-broadcast-radio-receiver)
-[Flashing the firmware](https://github.com/armel/uv-k5-firmware-custom/wiki/Flashing-the-firmware)
+* [About this firmware](https://github.com/armel/uv-k5-firmware-custom/wiki/About)
+* [Radio operation](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation)
+* [Menu](https://github.com/armel/uv-k5-firmware-custom/wiki/Menu)
+* [Button functions](https://github.com/armel/uv-k5-firmware-custom/wiki/Button-functions)
+* [Spectrum analyzer](https://github.com/armel/uv-k5-firmware-custom/wiki/Spectrum-analyzer)
+* [FM broadcast radio receiver](https://github.com/armel/uv-k5-firmware-custom/wiki/FM-broadcast-radio-receiver)
+* [Flashing the firmware](https://github.com/armel/uv-k5-firmware-custom/wiki/Flashing-the-firmware)
 
 
 10 [About this firmware](https://github.com/armel/uv-k5-firmware-custom/wiki/About)
