@@ -5,10 +5,10 @@ Welcome to the uv-k5-f4hwn-firmware wiki!
 # Other translations
 The wiki can be translated into other languages using Google translate. Four languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
 
-[Tłumaczenie polskie / Polish translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl)
-[Nederlandse vertaling / Dutch translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=nl)
-[Traduzione italiana / Italian translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=it)
-[Traduction française / French translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=fr)
+* [Tłumaczenie polskie / Polish translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl)
+* [Nederlandse vertaling / Dutch translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=nl)
+* [Traduzione italiana / Italian translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=it)
+* [Traduction française / French translation](https://github-com.translate.goog/armel/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=fr)
 # Other Manuals
 [Mode d'emploi - Quansheng UV K5 Firmware F4HWN V4.2 édition Bandscope](https://github.com/user-attachments/files/21702665/MODE.D.EMPLOI.-.Quansheng.UV.K5.Firmware.F4HWN.V4.2.pdf). Merci Mathieu 🙏🏻
 [Manuel](https://github.com/user-attachments/files/18348900/La.Radio.mais.version.3.9.pdf) en Français rédigé par Christian [F4WDC](https://www.qrz.com/db/F4WDC). Merci Christian 🙏🏻
