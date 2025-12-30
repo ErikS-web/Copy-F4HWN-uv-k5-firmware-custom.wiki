@@ -3,17 +3,12 @@ This firmware is a fork of [Egzumer custom firmware](https://github.com/egzumer/
 
 All is a cloned and customized version of DualTachyon's open firmware found [here](https://github.com/DualTachyon/uv-k5-firmware) ... a cool achievement !
 
-Note
-
-About Chirp, as many others firmwares, you need to use a dedicated driver available on [this repository](https://github.com/armel/uv-k5-chirp-driver).
-
-Warning
-
-THIS FIRMWARE HAS NO REAL BRAIN. PLEASE USE YOUR OWN. Use this firmware at your own risk (entirely). There is absolutely no guarantee that it will work in any way shape or form on your radio(s), it may even brick your radio(s), in which case, you'd need to buy another radio. Anyway, have fun.
-
-Caution
-
-I recommend to backup your eeprom with [k5prog](https://github.com/sq5bpf/k5prog) before playing with alternative firmwares. It's a good reflex to have.
+> [!Note]
+> About Chirp, as many others firmwares, you need to use a dedicated driver available on [this repository](https://github.com/armel/uv-k5-chirp-driver).
+> [!Warning]
+> THIS FIRMWARE HAS NO REAL BRAIN. PLEASE USE YOUR OWN. Use this firmware at your own risk (entirely). There is absolutely no guarantee that it will work in any way shape or form on your radio(s), it may even brick your radio(s), in which case, you'd need to buy another radio. Anyway, have fun.
+> [!Caution]
+> I recommend to backup your eeprom with [k5prog](https://github.com/sq5bpf/k5prog) before playing with alternative firmwares. It's a good reflex to have.
 
 # About the different editions
 There are currently 3 different editions of this firmware:
@@ -21,9 +16,8 @@ There are currently 3 different editions of this firmware:
 [Bandscope](https://github.com/armel/uv-k5-firmware-custom/wiki/Spectrum-analyzer): all features, with bandscope (spectrum analyzer) support, but without broadcast FM support,
 [Broadcast](https://github.com/armel/uv-k5-firmware-custom/wiki/FM-broadcast-radio-receiver): all features, with broadcast FM support, but without bandscope support,
 [RescueOps](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#rescueops-edition): all features, without bandscope and FM broadcast support, but specifically developed to integrate into a communication system designed for first responders (firefighters, etc.).
-Caution
-
-Voxless edition with bandscope and broadcast FM support, but without some features (Vox, MicBar, AirCopy, etc.) will no longer evolve since version 3.7, due to a lack of free space in DP32G030 flash memory.
+> [!Caution]
+> Voxless edition with bandscope and broadcast FM support, but without some features (Vox, MicBar, AirCopy, etc.) will no longer evolve since version 3.7, due to a lack of free space in DP32G030 flash memory.
 
 # Additional features
 Here's a list of the changes I've made...
