@@ -38,7 +38,7 @@ Here's a list of the changes I've made...
   * CTCSS or DCS value,
   * KeyLock message,
   * last RX,
-  * move `BatTxt` menu from 34/63 to 30/63 (just after BatSave menu 29/63),
+  * move `BatTxt` menu from 34/63 to 30/63 (just after `BatSave` menu 29/63),
   * rename `BackLt` to `BLTime`,
   * rename `BltTRX` to `BLTxRx`,
   * and more...
