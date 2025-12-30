@@ -24,9 +24,8 @@ In the frequency mode you manually type in the frequency with the keypad. You ca
 
 In the channel mode you can switch between saved memory channels. Memory channels can be added manually as mentioned before or with a computer with [CHIRP](https://github.com/armel/uvk5-chirp-driver).
 
-Warning
-
-Do not use Quansheng CPS it overwrites custom settings.
+> [!Warning]
+> Do not use Quansheng CPS it overwrites custom settings.
 
 Status bar
 At the top of the screen, on the first line, appears the status bar. It displays many information. Here are some examples:
@@ -39,9 +38,8 @@ Screenshot of the Quansheng K5 running the F4HWN firmware	Description
 5	The RX timer on the left indicates how long it has been since you received a signal, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated and you see the battery percentage.
 6	The small 1 in reverse video and >< means you're currently scanning LIST 1, CL means PTT is set to CLASSIC, the Light icon means the manual Backlight control is activated, and you see the battery percentage.
 7	The ALL icon and >< means you're currently scanning ALL channels, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated and you see the battery percentage.
-Note
-
-About RxMode, MO means MAIN ONLY, DW means MAIN TX / DUAL RX, DWR means DUAL RX RESPOND and XB means CROSS BAND.
+> [!Note]
+> About RxMode, MO means MAIN ONLY, DW means MAIN TX / DUAL RX, DWR means DUAL RX RESPOND and XB means CROSS BAND.
 
 About the FLock and TXLock menus
 In the past, there were a few band plans in the F Lock menu to meet various requests: PMR 446, FRS/GMRS/MURS, etc. However, adding new F Lock options always took up a lot of memory: new options in the F Lock menu, storing frequencies (for specialists, these are uint32_t each time, so they are very memory-consuming), etc.
@@ -154,9 +152,8 @@ Overview
 The RescueOps edition has been specifically developed to integrate into a communication system designed for first responders (firefighters, etc.). It does not include the bandscope or FM broadcast reception, which are likely unnecessary in this context. However, it includes support for Aircopy (potentially useful in the field, away from a PC), NOAA weather broadcasts (for North America), and enhanced Flashlight functionality, which can be set to fixed, blinking, or SOS modes. Additionally, a new menu has been added: SetKey. This menu allows users to select a key to activate RescueOps mode upon startup of the transceiver. Take a look to menu 70 (default Key is MENU, but it's possible too choose between MENU, UP, DOWN, EXIT and * SCAN).
 
 Usage
-Note
-
-[Emanuele](https://github.com/emanuelegissi), a member of the “[Corpo nazionale dei Vigili del fuoco](https://en.wikipedia.org/wiki/Vigili_del_Fuoco)”, has written a [documentation](https://github.com/emanuelegissi/uv-k5-firmware-custom/wiki) specifically dedicated to the use of the RescueOps edition. Many thanks to him.
+> [!Note]
+> [Emanuele](https://github.com/emanuelegissi), a member of the “[Corpo nazionale dei Vigili del fuoco](https://en.wikipedia.org/wiki/Vigili_del_Fuoco)”, has written a [documentation](https://github.com/emanuelegissi/uv-k5-firmware-custom/wiki) specifically dedicated to the use of the RescueOps edition. Many thanks to him.
 
 By default, the transceiver functions like any other firmware version, allowing access to menus (and hidden menus), long presses or F key combinations to activate various functions directly from the keyboard (e.g., to start a scan or adjust transmission power), as well as shortcuts.
 
@@ -188,9 +185,8 @@ Game
 K5 Viewer (⛔️ **disable in Basic & Game editions **)
 K5Viewer is a lightweight viewer that displays the live screen output of the Quansheng K5 transceiver (running F4HWN firmware), transmitted via UART to your computer through a Baofeng/Kenwood-style USB-to-Serial cable.
 
-Warning
-
-K5Viewer IS NOT A REMOTE CONTROL TOOL.
+> [!Warning]
+> K5Viewer IS NOT A REMOTE CONTROL TOOL.
 
 Here is a quick tutorial for dummies:
 
