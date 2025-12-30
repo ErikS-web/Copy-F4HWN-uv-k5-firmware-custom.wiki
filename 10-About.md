@@ -95,8 +95,7 @@ Here's a list of the changes I've made...
 <html>
 <body>
 <!--StartFragment-->
-<img width="512" height="320" alt="image" src="https://github.com/user-attachments/assets/4d34b8b7-4e68-49b7-a192-3eaa30bbb3ce" />
-<img width="512" height="320" alt="image" src="https://github.com/user-attachments/assets/8070fcea-c44b-4d43-be39-6c7290d8748b" />
+<img width="512" height="320" alt="image" src="https://github.com/user-attachments/assets/4d34b8b7-4e68-49b7-a192-3eaa30bbb3ce" /> <img width="512" height="320" alt="image" src="https://github.com/user-attachments/assets/8070fcea-c44b-4d43-be39-6c7290d8748b" />
 Dual Watch / Classic Smeter | Dual Watch / Tiny Smeter
 <!--EndFragment-->
 </body>
